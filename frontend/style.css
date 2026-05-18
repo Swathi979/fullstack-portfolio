@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px;
+    background: purple;
+}
+
+.section {
+    padding: 40px;
+    text-align: center;
+}
